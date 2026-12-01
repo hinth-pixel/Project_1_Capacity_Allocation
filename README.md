@@ -1,6 +1,3 @@
-| `P1_final.xlsx` | Main workbook: baseline results, scenario comparison, conclusions |
-| `P1_kich_ban_1.xlsx` | Solved workbook for scenario 1 (carrier B capacity +20%) |
-| `P1_kich_ban_2.xlsx` | Solved workbook for scenario 2 (VIP OTP threshold 85%) |
 # Air Freight Capacity Allocation (Excel Solver)
 
 Allocate weekly air-freight shipments to carriers at the lowest total cost, subject to carrier capacity and service requirements, and measure how much the capacity limits cost.
@@ -11,9 +8,9 @@ Allocate weekly air-freight shipments to carriers at the lowest total cost, subj
 
 40 shipments go to 3 destinations (ICN, SIN, FRA). Each destination has 4 carriers (A-D) with a weekly capacity, an all-in rate (base + fuel + security surcharge, USD/kg), transit time and on-time performance (OTP). Each shipment must be assigned to exactly one carrier so that:
 
-1. total cost is minimised, where cost = chargeable kg x all-in rate;
-2. no carrier exceeds its capacity;
-3. the carrier's transit time is within the shipment's maximum transit days;
+1. Total cost is minimised, where cost = chargeable kg x all-in rate;
+2. No carrier exceeds its capacity;
+3. The carrier's transit time is within the shipment's maximum transit days;
 4. VIP shipments only go to carriers with OTP at or above a minimum threshold.
 
 Chargeable weight = MAX(gross kg, L x W x H x pieces / 6000).
@@ -26,6 +23,14 @@ Chargeable weight = MAX(gross kg, L x W x H x pieces / 6000).
 - Summary sheet classifies each lane as FULL (utilisation >= 95%), SPARE (< 75%) or normal, ranks carriers by price within each destination, and flags where extra capacity is most worth negotiating.
 
 ## Files
+
+| File | Content |
+|---|---|
+| `P1_final.xlsx` | Main workbook: baseline results, scenario comparison, conclusions |
+| `P1_kich_ban_1.xlsx` | Solved workbook for scenario 1 (carrier B capacity +20%) |
+| `P1_kich_ban_2.xlsx` | Solved workbook for scenario 2 (VIP OTP threshold 85%) |
+
+Sheets inside each workbook:
 
 | Sheet | Content |
 |---|---|
